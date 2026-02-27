@@ -1,0 +1,183 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    font-family: "Poppins", sans-serif;
+
+}
+
+#main {
+    background-image: url(Fundo.png);
+    width: 100vw;
+    height: 100vh;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#container1 {
+    backdrop-filter: blur(35px);
+    background-color: rgba(0, 0, 0, 0.26);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    padding: 50px;
+    border-radius: 30px;
+    box-shadow: 0 0 20px 5px rgba(0, 0, 0, 0.418);
+    user-select: none;
+}
+
+#container2 {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+#welcome {
+    font-size: 40px;
+    font-weight: 700;
+    pointer-events: none;
+    user-select: none;
+}
+
+#usuario {
+    margin-left: 10px;
+    margin-top: -32px;
+    position: absolute;
+    pointer-events: none;
+    transition: all 0.5s;
+    color: rgba(255, 255, 255, 0.6);
+}
+
+#email:hover + #usuario {
+    margin-left: 390px;
+    color: white;
+}
+
+#email:not(:placeholder-shown) + #usuario {
+    color: rgba(255, 255, 255, 0.6);
+    margin-left: 390px;
+}
+
+#email:focus + #usuario {
+    margin-left: 390px;
+    color: white;
+}
+
+#email {
+    width: 450px;
+    border-radius: 10px;
+    padding: 10px;
+    background: rgba(0, 0, 0, 0.205);
+    border: none;
+    color: white;
+}
+
+#pass {
+    color: rgba(255, 255, 255, 0.6);
+    margin-left: 10px;
+    margin-top: -32px;
+    position: absolute;
+    pointer-events: none;
+    transition: all 0.5s;
+}
+
+#senha:hover + #pass {
+    margin-left: 390px;
+    color: white;
+}
+
+#senha:not(:placeholder-shown) + #pass {
+    color: rgba(255, 255, 255, 0.6);
+    margin-left: 390px;
+}
+
+#senha:focus + #pass {
+    margin-left: 390px;
+    color: white;
+}
+
+#senha {
+    width: 450px;
+    border-radius: 10px;
+    padding: 10px;
+    background: rgba(0, 0, 0, 0.205);
+    border: none;
+    color: white;
+}
+
+.input input:focus {
+    border: 0;
+    outline: 0;
+}
+
+#lembrar a{
+    margin-left: 8px;
+    display: inline-block;
+    color: rgb(0, 0, 0);
+    text-decoration: none;
+    transition: all 0.5s;
+}
+
+#lembrar a:hover{
+    transform: scale(1.07);
+    color: rgb(0, 0, 0);
+    text-decoration: underline;
+}
+
+#icons {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    cursor: pointer;
+}
+
+#icons i {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgba(0, 0, 0, 0.349);
+    border-radius: 10px;
+    width: 50px;
+    height: 50px;
+    transition: all 0.5s;
+}
+
+#icons i:hover{
+    margin-inline: 15px;
+    transform: scale(1.4);
+}
+
+#registro a{
+    margin-left: 8px;
+    display: inline-block;
+    color: rgb(0, 0, 0);
+    text-decoration: none;
+    transition: all 0.5s;
+}
+
+#registro a:hover{
+    transform: scale(1.07);
+    color: rgb(0, 0, 0);
+    text-decoration: underline;
+}
+
+#botão button{
+    border: 0;
+    border-radius: 100px;
+    font-size: 25px;
+    padding: 10px;
+    width: 130px;
+    cursor: pointer;
+    transition: all 0.5s;
+}
+
+#botão button:hover{
+    transform: translate(-2px,-2px);
+}
